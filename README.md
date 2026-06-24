@@ -56,3 +56,21 @@ npm install
 
 # Run dev server / 启动开发服务
 npm run dev
+
+## Directory Structure / 目录结构
+persona-ratings-demo/          # 这就是你的唯一仓库
+├── backend/                   # Spring Boot (IDEA 打开这个子目录)
+│   ├── src/
+│   ├── Dockerfile
+│   └── pom.xml
+├── frontend/                  # React + Vite (VS Code 打开这个子目录)
+│   ├── src/
+│   ├── Dockerfile
+│   ├── package.json
+│   └── vite.config.ts
+├── k8s/                       # 你的运维主场
+│   ├── backend-deployment.yaml
+│   ├── frontend-deployment.yaml
+│   └── ingress.yaml
+├── docker-compose.yml         # 本地一键启动
+└── README.md                  # 双语版项目说明
